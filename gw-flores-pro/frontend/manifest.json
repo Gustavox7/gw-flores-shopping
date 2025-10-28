@@ -1,0 +1,15 @@
+{
+  "name": "GW Flores Shopping",
+  "short_name": "GW Flores",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#1f7a3b",
+  "theme_color": "#1f7a3b",
+  "icons": [
+    {
+      "src": "assets/favicon.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    }
+  ]
+}
